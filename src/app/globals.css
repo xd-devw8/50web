@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #121212;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #1E1E1E; }
+::-webkit-scrollbar-thumb { background: #D32F2F; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #EF5350; }
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes progress {
+  from { width: 0% }
+  to   { width: 100% }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-12px); }
+}
+
+.animate-slide-in { animation: slideIn 0.5s ease forwards; }
+.animate-progress { animation: progress 5s linear forwards; }
+.animate-float    { animation: float 6s ease-in-out infinite; }
+
+/* Article prose */
+.prose-article h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #2A2A2A;
+}
+.prose-article h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #FFC107;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+.prose-article p {
+  color: #d1d5db;
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+}
+.prose-article strong { color: #ffffff; font-weight: 600; }
+.prose-article ul {
+  color: #d1d5db;
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+  list-style: disc;
+}
+.prose-article ol {
+  color: #d1d5db;
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+  list-style: decimal;
+}
+.prose-article li { margin-bottom: 0.5rem; line-height: 1.7; }
+.prose-article pre {
+  background: #1E1E1E;
+  border: 1px solid #2A2A2A;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+.prose-article pre code {
+  color: #FFC107;
+  font-size: 0.875rem;
+  font-family: 'Fira Code', monospace;
+  background: transparent;
+  padding: 0;
+}
+.prose-article code {
+  background: #2A2A2A;
+  color: #FFC107;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-family: 'Fira Code', monospace;
+}
+.prose-article a {
+  color: #FFC107;
+  text-decoration: underline;
+}
+.prose-article blockquote {
+  border-left: 4px solid #D32F2F;
+  padding-left: 1rem;
+  color: #9ca3af;
+  font-style: italic;
+  margin-bottom: 1.25rem;
+}
